@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Criminal</string>
+    <string name="crime_title_hint">Introduce un título para el delito.</string>
+    <string name="crime_title_label">Título</string>
+    <string name="crime_details_label">Detalles</string>
+    <string name="crime_solved_label">Resuelto</string>
+    <string name="new_crime">Nuevo delito</string>
+    <string name="crime_suspect_text">Elegir sospechoso</string>
+    <string name="crime_report_text">Enviar informe del delito</string>
+    <string name="send_report">Enviar informe del delito mediante</string>
+    <string name="snackbar_solved">¡Delito marcado como resuelto!</string>
+    <string name="snackbar_unsolved">Delito marcado como no resuelto</string>
+    <string name="snackbar_cancel">CANCELAR</string>
+    <string name="snackbar_action_cancelled">Acción cancelada</string>
+    <string name="error_empty_title">Introduce un título para el delito</string>
+    <string name="error_not_solved">Marca la casilla «Resuelto»</string>
+    <string name="error_empty_title_and_not_solved">Introduce un título y marca la casilla «Resuelto»</string>
+    <string name="date_picker_hint">Seleccionar fecha</string>
+    <string name="hello_blank_fragment">Hola, fragmento vacío</string>
+</resources>
